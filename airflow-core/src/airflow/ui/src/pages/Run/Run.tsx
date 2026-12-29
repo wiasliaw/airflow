@@ -91,7 +91,7 @@ export const Run = () => {
           <HeaderCardSkeleton stats={RUN_STAT_SKELETON} type="dagRun" />
         )
       ) : (
-        <Header dagRun={dagRun} error={shownError} />
+        <Header dagRun={dagRun} error={shownError} key={JSON.stringify([dagRun.dag_id, dagRun.dag_run_id])} />
       )}
     </DetailsPanel>
   );
